@@ -1,0 +1,3 @@
+node_modules/
+budget_mate.db
+.env
